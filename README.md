@@ -5,29 +5,29 @@
 
 <br/>
 
-<!-- HEADER ANIMADO -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=C084FC&center=true&vCenter=true&repeat=true&width=500&height=45&lines=Ol%C3%A1%2C+eu+sou+a+Zaynne!;Full+Stack+Dev+in+progress+%F0%9F%9A%80;Engenharia+de+Software+%40+Inteli+%F0%9F%8E%93)](https://git.io/typing-svg)
+<!-- ANIMATED HEADER -->
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=C084FC&center=true&vCenter=true&repeat=true&width=500&height=45&lines=Hey%2C+I'm+Zaynne!;Full+Stack+Dev+in+progress+%F0%9F%9A%80;Software+Engineering+%40+Inteli+%F0%9F%8E%93)](https://git.io/typing-svg)
 
 </div>
 
 ---
 
-<!-- SOBRE MIM -->
-## 🧬 Sobre mim
+<!-- ABOUT ME -->
+## 🧬 About Me
 
-**🎓 Quem sou**
+**🎓 Who I am**
 <br/>
-Estudante de Engenharia de Software no **Inteli** (1º ano), apaixonada por tecnologia e por criar soluções que fazem a diferença.
-<br/>
-
-**🚀 O que me move**
-<br/>
-Acredito que tecnologia boa é a que **resolve problemas reais**. Amo criar produtos digitais, automatizar processos e desenvolver projetos com **impacto social**.
+Software Engineering student at **Inteli** (1st year), passionate about technology and building solutions that make a difference.
 <br/>
 
-**⚡ Fora do código**
+**🚀 What drives me**
 <br/>
-Você me encontra jogando futevôlei 🏐, testando receitas na cozinha 🍳 ou ouvindo música pra tudo 🎧
+I believe great technology is the one that **solves real problems**. I love creating digital products, automating processes, and developing projects with **social impact**.
+<br/>
+
+**⚡ Outside of code**
+<br/>
+You'll find me playing footvolley 🏐, trying new recipes in the kitchen 🍳, or listening to music nonstop 🎧
 
 ---
 
@@ -36,7 +36,7 @@ Você me encontra jogando futevôlei 🏐, testando receitas na cozinha 🍳 ou 
 
 <div align="center">
 
-#### 👩‍💻 Linguagens
+#### 👩‍💻 Languages
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -51,7 +51,7 @@ Você me encontra jogando futevôlei 🏐, testando receitas na cozinha 🍳 ou 
 #### 🎨 Design
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
-#### 🧰 Ferramentas
+#### 🧰 Tools
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
@@ -76,8 +76,8 @@ Você me encontra jogando futevôlei 🏐, testando receitas na cozinha 🍳 ou 
 
 ---
 
-<!-- GRÁFICO DE ATIVIDADE -->
-## 📈 Atividade Recente
+<!-- ACTIVITY GRAPH -->
+## 📈 Recent Activity
 
 <div align="center">
 
@@ -87,28 +87,28 @@ Você me encontra jogando futevôlei 🏐, testando receitas na cozinha 🍳 ou 
 
 ---
 
-<!-- PROJETOS EM DESTAQUE -->
-## 🌟 Projetos em Destaque
+<!-- FEATURED PROJECTS -->
+## 🌟 Featured Projects
 
 <div align="center">
 
-<!-- Substitua os links quando tiver projetos! -->
+<!-- Replace the links once you have projects! -->
 
-<a href="https://github.com/zaynnecalleraa/SEU-PROJETO-1">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=zaynnecalleraa&repo=SEU-PROJETO-1&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=c084fc&icon_color=a78bfa&text_color=c9d1d9" />
+<a href="https://github.com/zaynnecalleraa/YOUR-PROJECT-1">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=zaynnecalleraa&repo=YOUR-PROJECT-1&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=c084fc&icon_color=a78bfa&text_color=c9d1d9" />
 </a>
-<a href="https://github.com/zaynnecalleraa/SEU-PROJETO-2">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=zaynnecalleraa&repo=SEU-PROJETO-2&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=c084fc&icon_color=a78bfa&text_color=c9d1d9" />
+<a href="https://github.com/zaynnecalleraa/YOUR-PROJECT-2">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=zaynnecalleraa&repo=YOUR-PROJECT-2&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=c084fc&icon_color=a78bfa&text_color=c9d1d9" />
 </a>
 
 </div>
 
-> 💡 *Em breve novos projetos aqui! Stay tuned...* ✨
+> 💡 *New projects coming soon! Stay tuned...* ✨
 
 ---
 
-<!-- REDES SOCIAIS -->
-## 💬 Vamos conectar?
+<!-- SOCIAL -->
+## 💬 Let's connect!
 
 <div align="center">
 
@@ -128,6 +128,5 @@ Você me encontra jogando futevôlei 🏐, testando receitas na cozinha 🍳 ou 
 <br/>
 
 ![](https://komarev.com/ghpvc/?username=zaynnecalleraa&color=a78bfa&style=for-the-badge&label=PROFILE+VIEWS)
-
 
 </div>
